@@ -1,1 +1,1 @@
-Wiki for Blok Tech | Cheun Yin Zhang | Tech 3 |
+Wiki for Tech Track, Information Design | Cheun Yin Zhang 
