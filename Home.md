@@ -1,1 +1,3 @@
-Welcome to the tech-track-22-23 wiki!
+👋
+
+Hi, dit is de Wiki van Cheun voor Blok Tech!
