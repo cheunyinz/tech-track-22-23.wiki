@@ -1,0 +1,5 @@
+Terug kijkend naar het project kan ik blij zijn met hetgeen wat ik heb ontwikkeld. Tijdens het concept bedenken maakte ik te veel zorgen of iets moeilijk was om te maken of niet. Uiteindelijk had ik dat losgelaten en een concept gekozen wat ik wil en vol voor gegaan. Om nu te zien dat het ook echt gelukt is is erg satisfying. Het was zeker niet makkelijk, vooral omdat ik ook een tijdje niet met Javascript had gewerkt en ook nooit echt makkelijk vond;. 
+
+Wat goed ging is dat ik nu wel steeds vaker ging vragen, in het begin bij andere vakken deed ik dit niet vaak genoeg waardoor ik te lang vastzit aan iets wat onnodig tijd kost en ook eigenlijk niet zelf op te lossen was. 
+
+Wat ik volgende keer beter kon doen is misschien durven met meer technologieen te experimenteren. Tijdens dit project was ik erg gefocust om het af te krijgen en spendeerde ik niet veel tijd aan het experimenteren met andere technologieen zoals React, Svelt of zelfs Pyton voor de crawler. Want als ik daar meer tijd aan had besteed had ik misschien de Python crawler wel werkend kunnen krijgen, nu had ik er eerlijk gezegd niet eens naar gekeken maar gelijk voor wat anders gekozen.
