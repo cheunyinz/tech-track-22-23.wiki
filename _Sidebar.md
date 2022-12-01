@@ -19,14 +19,3 @@
 
 - [Templating engine](https://github.com/cheunyinz/pt_matching_app/wiki/templating)
 - [Database structure](https://github.com/cheunyinz/pt_matching_app/wiki/database)
-
-## Client-side
-
-- [JavaScript concepts](https://github.com/cheunyinz/pt_matching_app/wiki/javascript)
-- [Component](https://github.com/cheunyinz/pt_matching_app/wiki/component)
-
-## Meta
-
-- [Feedback](https://github.com/cheunyinz/pt_matching_app/wiki/feedback)
-- [Progress](https://github.com/cheunyinz/pt_matching_app/wiki/progress)
-- [Resources](https://github.com/cheunyinz/pt_matching_app/wiki/resources)
