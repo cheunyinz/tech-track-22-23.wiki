@@ -1,8 +1,8 @@
 ## Menu
 
-- [Home](https://github.com/cheunyinz/pt_matching_app/wiki/Home)
-- [Process](https://github.com/cheunyinz/pt_matching_app/wiki/process)
-- [Gast colleges](https://github.com/cheunyinz/pt_matching_app/wiki/gastcollege)
-- [Reflectie](https://github.com/cheunyinz/pt_matching_app/wiki/reflectie)
+- [Home](https://github.com/cheunyinz/tech-track-22-23/wiki/Home)
+- [Process](https://github.com/cheunyinz/tech-track-22-23/wiki/process)
+- [Gast colleges](https://github.com/cheunyinz/tech-track-22-23/wiki/gastcollege)
+- [Reflectie](https://github.com/cheunyinz/tech-track-22-23/wiki/reflectie)
 
 
